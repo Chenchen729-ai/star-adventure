@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#10172a" />
+  <title>星芽大冒险</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <header>
+      <div>
+        <p class="eyebrow">PIXEL PLATFORMER</p>
+        <h1>星芽大冒险</h1>
+      </div>
+      <div class="hud" aria-live="polite">
+        <span>星星 <b id="coins">0</b>/12</span>
+        <span>生命 <b id="lives">3</b></span>
+        <span>时间 <b id="time">120</b></span>
+      </div>
+    </header>
+
+    <section class="screen-wrap">
+      <canvas id="game" width="960" height="540" aria-label="星芽大冒险游戏画面"></canvas>
+      <div class="scanlines"></div>
+      <div class="overlay" id="overlay">
+        <p class="badge">第一关 · 云上草原</p>
+        <h2 id="overlayTitle">准备出发？</h2>
+        <p id="overlayText">收集星星，避开刺球，抵达右侧的传送门。</p>
+        <button id="startBtn">开始冒险 <span>↵</span></button>
+        <p class="hint">A / D 移动 · W / 空格跳跃 · R 重开</p>
+      </div>
+    </section>
+
+    <div class="mobile-controls" aria-label="触屏控制">
+      <div class="move-controls">
+        <button data-key="ArrowLeft" aria-label="向左">◀</button>
+        <button data-key="ArrowRight" aria-label="向右">▶</button>
+      </div>
+      <button class="jump" data-key="Space" aria-label="跳跃">↑</button>
+    </div>
+
+    <footer>
+      <span><i class="dot green"></i>到达传送门即可胜利</span>
+      <span><i class="dot yellow"></i>踩在敌人头顶可击败它</span>
+    </footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
